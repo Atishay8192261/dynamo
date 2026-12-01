@@ -3035,9 +3035,9 @@ dependencies = [
 
 [[package]]
 name = "dynamo-renderer"
-version = "10.4.3"
+version = "10.4.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f19978746d8472c58fb380960e51c72aa963d30e0b441227f9d8d15961854eb7"
+checksum = "0f79afa8712cfe4e51bc196a48ef8481738fc425d9dcaa9c705540dbb39d8363"
 dependencies = [
  "aho-corasick",
  "anyhow",

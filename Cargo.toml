@@ -111,7 +111,7 @@ dynamo-lpx = { path = "lib/backends/lpx", version = "1.8.0" }
 dynamo-triton = { path = "lib/backends/triton", version = "1.8.0" }
 dynamo-rl = { path = "lib/rl", version = "1.8.0" }
 dynamo-tokenizers = { version = "=4.3.1" }
-dynamo-renderer = { version = "=10.4.3" }
+dynamo-renderer = { version = "=10.4.5" }
 dynamo-tokens = { path = "lib/tokens", version = "1.8.0" }
 dynamo-truthy = { path = "lib/truthy", version = "1.8.0" }
 dynamo-error = { path = "lib/error", version = "1.8.0" }
