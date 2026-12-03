@@ -57,6 +57,7 @@ frontend:
           - components/src/dynamo/frontend/**
           - lib/llm/src/http/**
           - lib/llm/src/grpc/**
+          - lib/kserve/**
           - lib/preprocessor/src/**
           - lib/frontend-protocols/src/**
           - lib/generate-format/**
