@@ -268,6 +268,7 @@
 
 # === observability  (@ai-dynamo/dynamo-observability-codeowners) ===
 /lib/metrics/                                                                                           @ai-dynamo/dynamo-observability-codeowners
+/lib/jsonl-gz/                                                                                          @ai-dynamo/dynamo-observability-codeowners
 /dev/observability/                                                                                     @ai-dynamo/dynamo-observability-codeowners
 /deploy/observability/                                                                                  @ai-dynamo/dynamo-observability-codeowners
 /dev/docker-observability.yml                                                                           @ai-dynamo/dynamo-observability-codeowners
@@ -528,7 +529,6 @@ requirements.txt                                                                
 /lib/llm/src/entrypoint/input/                                                                          @ai-dynamo/dynamo-frontend-codeowners
 /lib/preprocessor/src/media.rs                                                                          @ai-dynamo/dynamo-multimodal-codeowners
 /lib/state-sync/src/metrics.rs                                                                          @ai-dynamo/dynamo-router-codeowners
-/lib/telemetry/src/jsonl_gz.rs                                                                          @ai-dynamo/dynamo-observability-codeowners
 /tests/fault_tolerance/deploy/                                                                          @ai-dynamo/dynamo-fault-tolerance-codeowners
 /lib/router-host/src/migration/                                                                         @ai-dynamo/dynamo-runtime-codeowners
 /lib/state-sync/src/sequence.rs                                                                         @ai-dynamo/dynamo-router-codeowners
