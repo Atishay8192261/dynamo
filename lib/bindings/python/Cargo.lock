@@ -2226,6 +2226,7 @@ dependencies = [
  "dynamo-tokenizers",
  "dynamo-worker-selection",
  "futures",
+ "http 1.4.2",
  "libc",
  "parking_lot",
  "prometheus",
