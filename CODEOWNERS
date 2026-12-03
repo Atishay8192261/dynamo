@@ -209,7 +209,6 @@
 /lib/discovery/                                                                                         @ai-dynamo/dynamo-runtime-codeowners
 /lib/llm/tests/                                                                                         @ai-dynamo/dynamo-runtime-codeowners
 /lib/telemetry/                                                                                         @ai-dynamo/dynamo-runtime-codeowners
-/lib/bindings/c/                                                                                        @ai-dynamo/dynamo-runtime-codeowners
 /lib/model-card/                                                                                        @ai-dynamo/dynamo-runtime-codeowners
 /lib/state-sync/                                                                                        @ai-dynamo/dynamo-runtime-codeowners
 /tests/CLAUDE.md                                                                                        @ai-dynamo/dynamo-runtime-codeowners
